@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:fhir="http://hl7.org/fhir/feed" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Enigma Global eHealth FHIR Packages</title>
+    <description>Maritime IPS (MIPS) packages published by Enigma Global eHealth</description>
+    <link>https://fhir.enigmaglobalhealth.com/package-feed.xml</link>
+    <generator>Enigma Global eHealth</generator>
+    <lastBuildDate>Tue, 01 Dec 2026 13:30:00 +0100</lastBuildDate>
+    <atom:link href="https://fhir.enigmaglobalhealth.com/package-feed.xml" rel="self" type="application/rss+xml"/>
+    <pubDate>Tue, 01 Dec 2026 13:30:00 +0100</pubDate>
+    <language>en</language>
+    <ttl>600</ttl>
+    <item>
+      <title>enigmaglobalhealth.fhir.mips#0.2.1</title>
+      <description>Maritime International Patient Summary (MIPS): FHIR definitions for the ship's context in an IPS - vessel type, flag state, vessel status with its code system and value set, position date and time, persons on board, medical care on board, medical stores category, nearest medical care, communication method, and the IMO ship number identifier system. Draft, for test use.</description>
+      <link>https://fhir.enigmaglobalhealth.com/0.2.1/package.tgz</link>
+      <guid isPermaLink="true">https://fhir.enigmaglobalhealth.com/0.2.1/package.tgz</guid>
+      <dc:creator>Enigma Global eHealth</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Tue, 01 Dec 2026 11:15:00 +0100</pubDate>
+    </item>
+  </channel>
+</rss>
