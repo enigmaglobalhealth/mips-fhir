@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IMO ship identification number</title><style>body{font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;max-width:60rem;margin:2rem auto;padding:0 1rem;color:#1b1b1b;line-height:1.5}
+h1{font-size:1.6rem}h2{font-size:1.2rem;margin-top:2rem}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
+th{background:#f2f4f7}code,pre{background:#f6f8fa;border-radius:4px}code{padding:.1rem .3rem}pre{padding:.8rem;overflow:auto;font-size:.85rem}
+.note{background:#fff8e1;border:1px solid #f0d58c;padding:.6rem .8rem;border-radius:4px}a{color:#0b5cad}</style></head><body><p><a href="index.html">← MIPS FHIR definitions</a></p><h1>IMO ship identification number</h1><table><tr><th>Resource</th><td>NamingSystem</td></tr><tr><th>Canonical / URI</th><td>https://fhir.enigmaglobalhealth.com/sid/imo</td></tr><tr><th>Version</th><td>0.2.1</td></tr><tr><th>Status</th><td>draft</td></tr><tr><th>Summary</th><td>Identifier system (identifier)</td></tr><tr><th>Description</th><td>The seven-digit IMO ship identification number, permanently assigned to a vessel&#x27;s hull and unchanged through changes of name, flag or owner. MIPS carries it in Location.identifier for the vessel a seafarer serves on. Checked on 01-12-2026: the HL7 identifier registry has no system for ships, vessels or IMO numbers.</td></tr><tr><th>Usage</th><td>Identifier.system for an IMO number. A call sign or an MMSI is a different identifier and must not use this system.</td></tr></table><p>Raw definition: <a href="NamingSystem-imo-ship-number.json">NamingSystem-imo-ship-number.json</a></p><h2>JSON</h2><pre>{
+  &quot;resourceType&quot;: &quot;NamingSystem&quot;,
+  &quot;id&quot;: &quot;imo-ship-number&quot;,
+  &quot;name&quot;: &quot;ImoShipIdentificationNumber&quot;,
+  &quot;status&quot;: &quot;draft&quot;,
+  &quot;kind&quot;: &quot;identifier&quot;,
+  &quot;date&quot;: &quot;2026-12-01&quot;,
+  &quot;publisher&quot;: &quot;Enigma Global eHealth&quot;,
+  &quot;contact&quot;: [
+    {
+      &quot;name&quot;: &quot;Enigma Global eHealth&quot;,
+      &quot;telecom&quot;: [
+        {
+          &quot;system&quot;: &quot;url&quot;,
+          &quot;value&quot;: &quot;https://www.enigmaglobalhealth.com&quot;
+        }
+      ]
+    }
+  ],
+  &quot;responsible&quot;: &quot;The International Maritime Organization (IMO) issues the numbers. Enigma Global eHealth only names the identifier system, until HL7 or the IMO registers one; this URI is then kept as an alias.&quot;,
+  &quot;description&quot;: &quot;The seven-digit IMO ship identification number, permanently assigned to a vessel&#x27;s hull and unchanged through changes of name, flag or owner. MIPS carries it in Location.identifier for the vessel a seafarer serves on. Checked on 01-12-2026: the HL7 identifier registry has no system for ships, vessels or IMO numbers.&quot;,
+  &quot;jurisdiction&quot;: [
+    {
+      &quot;coding&quot;: [
+        {
+          &quot;system&quot;: &quot;http://unstats.un.org/unsd/methods/m49/m49.htm&quot;,
+          &quot;code&quot;: &quot;001&quot;,
+          &quot;display&quot;: &quot;World&quot;
+        }
+      ]
+    }
+  ],
+  &quot;usage&quot;: &quot;Identifier.system for an IMO number. A call sign or an MMSI is a different identifier and must not use this system.&quot;,
+  &quot;uniqueId&quot;: [
+    {
+      &quot;type&quot;: &quot;uri&quot;,
+      &quot;value&quot;: &quot;https://fhir.enigmaglobalhealth.com/sid/imo&quot;,
+      &quot;preferred&quot;: true,
+      &quot;comment&quot;: &quot;The canonical identifier system for IMO ship numbers in MIPS.&quot;
+    }
+  ]
+}</pre><p style="margin-top:3rem;font-size:.85rem;color:#666">enigmaglobalhealth.fhir.mips 0.2.1 · draft, test use · © 2026 Enigma Global eHealth (MIPS) · CC-BY-4.0 · FHIR R4 (4.0.1)</p></body></html>

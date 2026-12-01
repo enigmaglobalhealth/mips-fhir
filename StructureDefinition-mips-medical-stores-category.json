@@ -1,0 +1,57 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "mips-medical-stores-category",
+  "url": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-medical-stores-category",
+  "version": "0.2.1",
+  "name": "MIPSMedicalStoresCategory",
+  "title": "MIPS medical stores category",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "publisher": "Enigma Global eHealth (MIPS)",
+  "description": "The category of the medical chest carried on board, for example Category A (openEHR 'Medical stores category').",
+  "fhirVersion": "4.0.1",
+  "kind": "complex-type",
+  "abstract": false,
+  "context": [
+    {
+      "type": "element",
+      "expression": "Location"
+    }
+  ],
+  "type": "Extension",
+  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Extension",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "Extension",
+        "path": "Extension",
+        "short": "MIPS medical stores category",
+        "definition": "The category of the medical chest carried on board, for example Category A (openEHR 'Medical stores category').",
+        "max": "1"
+      },
+      {
+        "id": "Extension.extension",
+        "path": "Extension.extension",
+        "max": "0"
+      },
+      {
+        "id": "Extension.url",
+        "path": "Extension.url",
+        "fixedUri": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-medical-stores-category"
+      },
+      {
+        "id": "Extension.value[x]",
+        "path": "Extension.value[x]",
+        "min": 1,
+        "type": [
+          {
+            "code": "string"
+          }
+        ]
+      }
+    ]
+  },
+  "copyright": "Copyright 2026 Enigma Global eHealth. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/"
+}

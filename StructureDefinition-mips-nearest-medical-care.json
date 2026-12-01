@@ -1,0 +1,152 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "mips-nearest-medical-care",
+  "url": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-nearest-medical-care",
+  "version": "0.2.1",
+  "name": "MIPSNearestMedicalCare",
+  "title": "MIPS nearest medical care",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "publisher": "Enigma Global eHealth (MIPS)",
+  "description": "The nearest place where medical care can be reached, with its distance and the estimated time to reach it (openEHR 'Nearest medical care').",
+  "fhirVersion": "4.0.1",
+  "kind": "complex-type",
+  "abstract": false,
+  "context": [
+    {
+      "type": "element",
+      "expression": "Location"
+    }
+  ],
+  "type": "Extension",
+  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Extension",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "Extension",
+        "path": "Extension",
+        "short": "MIPS nearest medical care",
+        "definition": "The nearest place where medical care can be reached, with its distance and the estimated time to reach it (openEHR 'Nearest medical care').",
+        "max": "*"
+      },
+      {
+        "id": "Extension.extension",
+        "path": "Extension.extension",
+        "slicing": {
+          "discriminator": [
+            {
+              "type": "value",
+              "path": "url"
+            }
+          ],
+          "rules": "closed"
+        }
+      },
+      {
+        "id": "Extension.extension:place",
+        "path": "Extension.extension",
+        "sliceName": "place",
+        "short": "Place",
+        "min": 1,
+        "max": "1"
+      },
+      {
+        "id": "Extension.extension:place.url",
+        "path": "Extension.extension.url",
+        "fixedUri": "place"
+      },
+      {
+        "id": "Extension.extension:place.value[x]",
+        "path": "Extension.extension.value[x]",
+        "min": 1,
+        "type": [
+          {
+            "code": "string"
+          }
+        ]
+      },
+      {
+        "id": "Extension.extension:distance",
+        "path": "Extension.extension",
+        "sliceName": "distance",
+        "short": "Distance",
+        "min": 0,
+        "max": "1"
+      },
+      {
+        "id": "Extension.extension:distance.url",
+        "path": "Extension.extension.url",
+        "fixedUri": "distance"
+      },
+      {
+        "id": "Extension.extension:distance.value[x]",
+        "path": "Extension.extension.value[x]",
+        "min": 1,
+        "type": [
+          {
+            "code": "Quantity"
+          }
+        ]
+      },
+      {
+        "id": "Extension.extension:estimatedTime",
+        "path": "Extension.extension",
+        "sliceName": "estimatedTime",
+        "short": "Estimated time to reach",
+        "min": 0,
+        "max": "1"
+      },
+      {
+        "id": "Extension.extension:estimatedTime.url",
+        "path": "Extension.extension.url",
+        "fixedUri": "estimatedTime"
+      },
+      {
+        "id": "Extension.extension:estimatedTime.value[x]",
+        "path": "Extension.extension.value[x]",
+        "min": 1,
+        "type": [
+          {
+            "code": "Duration"
+          }
+        ]
+      },
+      {
+        "id": "Extension.extension:comment",
+        "path": "Extension.extension",
+        "sliceName": "comment",
+        "short": "Comment",
+        "min": 0,
+        "max": "1"
+      },
+      {
+        "id": "Extension.extension:comment.url",
+        "path": "Extension.extension.url",
+        "fixedUri": "comment"
+      },
+      {
+        "id": "Extension.extension:comment.value[x]",
+        "path": "Extension.extension.value[x]",
+        "min": 1,
+        "type": [
+          {
+            "code": "string"
+          }
+        ]
+      },
+      {
+        "id": "Extension.url",
+        "path": "Extension.url",
+        "fixedUri": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-nearest-medical-care"
+      },
+      {
+        "id": "Extension.value[x]",
+        "path": "Extension.value[x]",
+        "max": "0"
+      }
+    ]
+  },
+  "copyright": "Copyright 2026 Enigma Global eHealth. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/"
+}

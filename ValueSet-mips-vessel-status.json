@@ -1,0 +1,21 @@
+{
+  "resourceType": "ValueSet",
+  "id": "mips-vessel-status",
+  "url": "https://fhir.enigmaglobalhealth.com/ValueSet/mips-vessel-status",
+  "version": "0.2.1",
+  "name": "MIPSVesselStatus",
+  "title": "MIPS vessel status",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-29",
+  "publisher": "Enigma Global eHealth (MIPS)",
+  "description": "All MIPS vessel status codes.",
+  "compose": {
+    "include": [
+      {
+        "system": "https://fhir.enigmaglobalhealth.com/CodeSystem/mips-vessel-status"
+      }
+    ]
+  },
+  "copyright": "Copyright 2026 Enigma Global eHealth. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/"
+}

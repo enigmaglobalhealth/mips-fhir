@@ -1,0 +1,57 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "mips-persons-on-board",
+  "url": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-persons-on-board",
+  "version": "0.2.1",
+  "name": "MIPSPersonsOnBoard",
+  "title": "MIPS number of persons on board",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "publisher": "Enigma Global eHealth (MIPS)",
+  "description": "The number of persons on board at the time recorded (openEHR 'Number of persons on board').",
+  "fhirVersion": "4.0.1",
+  "kind": "complex-type",
+  "abstract": false,
+  "context": [
+    {
+      "type": "element",
+      "expression": "Location"
+    }
+  ],
+  "type": "Extension",
+  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Extension",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "Extension",
+        "path": "Extension",
+        "short": "MIPS number of persons on board",
+        "definition": "The number of persons on board at the time recorded (openEHR 'Number of persons on board').",
+        "max": "1"
+      },
+      {
+        "id": "Extension.extension",
+        "path": "Extension.extension",
+        "max": "0"
+      },
+      {
+        "id": "Extension.url",
+        "path": "Extension.url",
+        "fixedUri": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-persons-on-board"
+      },
+      {
+        "id": "Extension.value[x]",
+        "path": "Extension.value[x]",
+        "min": 1,
+        "type": [
+          {
+            "code": "integer"
+          }
+        ]
+      }
+    ]
+  },
+  "copyright": "Copyright 2026 Enigma Global eHealth. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/"
+}

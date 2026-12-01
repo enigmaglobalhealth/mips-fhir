@@ -1,0 +1,57 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "mips-position-time",
+  "url": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-position-time",
+  "version": "0.2.1",
+  "name": "MIPSPositionTime",
+  "title": "MIPS position date/time",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "publisher": "Enigma Global eHealth (MIPS)",
+  "description": "When the vessel's position was recorded (openEHR 'Position date/time').",
+  "fhirVersion": "4.0.1",
+  "kind": "complex-type",
+  "abstract": false,
+  "context": [
+    {
+      "type": "element",
+      "expression": "Location"
+    }
+  ],
+  "type": "Extension",
+  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Extension",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "Extension",
+        "path": "Extension",
+        "short": "MIPS position date/time",
+        "definition": "When the vessel's position was recorded (openEHR 'Position date/time').",
+        "max": "1"
+      },
+      {
+        "id": "Extension.extension",
+        "path": "Extension.extension",
+        "max": "0"
+      },
+      {
+        "id": "Extension.url",
+        "path": "Extension.url",
+        "fixedUri": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-position-time"
+      },
+      {
+        "id": "Extension.value[x]",
+        "path": "Extension.value[x]",
+        "min": 1,
+        "type": [
+          {
+            "code": "dateTime"
+          }
+        ]
+      }
+    ]
+  },
+  "copyright": "Copyright 2026 Enigma Global eHealth. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/"
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MIPS medical care provider on board</title><style>body{font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;max-width:60rem;margin:2rem auto;padding:0 1rem;color:#1b1b1b;line-height:1.5}
+h1{font-size:1.6rem}h2{font-size:1.2rem;margin-top:2rem}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
+th{background:#f2f4f7}code,pre{background:#f6f8fa;border-radius:4px}code{padding:.1rem .3rem}pre{padding:.8rem;overflow:auto;font-size:.85rem}
+.note{background:#fff8e1;border:1px solid #f0d58c;padding:.6rem .8rem;border-radius:4px}a{color:#0b5cad}</style></head><body><p><a href="index.html">← MIPS FHIR definitions</a></p><h1>MIPS medical care provider on board</h1><table><tr><th>Resource</th><td>StructureDefinition</td></tr><tr><th>Canonical / URI</th><td>https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-medical-care-on-board</td></tr><tr><th>Version</th><td>0.2.1</td></tr><tr><th>Status</th><td>draft</td></tr><tr><th>Summary</th><td>Extension on Location; value: string; repeats: yes</td></tr><tr><th>Description</th><td>Who gives medical care on board (openEHR &#x27;Medical care provider on board&#x27;).</td></tr></table><p>Raw definition: <a href="StructureDefinition-mips-medical-care-on-board.json">StructureDefinition-mips-medical-care-on-board.json</a></p><h2>JSON</h2><pre>{
+  &quot;resourceType&quot;: &quot;StructureDefinition&quot;,
+  &quot;id&quot;: &quot;mips-medical-care-on-board&quot;,
+  &quot;url&quot;: &quot;https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-medical-care-on-board&quot;,
+  &quot;version&quot;: &quot;0.2.1&quot;,
+  &quot;name&quot;: &quot;MIPSMedicalCareOnBoard&quot;,
+  &quot;title&quot;: &quot;MIPS medical care provider on board&quot;,
+  &quot;status&quot;: &quot;draft&quot;,
+  &quot;experimental&quot;: true,
+  &quot;date&quot;: &quot;2026-12-01&quot;,
+  &quot;publisher&quot;: &quot;Enigma Global eHealth (MIPS)&quot;,
+  &quot;description&quot;: &quot;Who gives medical care on board (openEHR &#x27;Medical care provider on board&#x27;).&quot;,
+  &quot;fhirVersion&quot;: &quot;4.0.1&quot;,
+  &quot;kind&quot;: &quot;complex-type&quot;,
+  &quot;abstract&quot;: false,
+  &quot;context&quot;: [
+    {
+      &quot;type&quot;: &quot;element&quot;,
+      &quot;expression&quot;: &quot;Location&quot;
+    }
+  ],
+  &quot;type&quot;: &quot;Extension&quot;,
+  &quot;baseDefinition&quot;: &quot;http://hl7.org/fhir/StructureDefinition/Extension&quot;,
+  &quot;derivation&quot;: &quot;constraint&quot;,
+  &quot;differential&quot;: {
+    &quot;element&quot;: [
+      {
+        &quot;id&quot;: &quot;Extension&quot;,
+        &quot;path&quot;: &quot;Extension&quot;,
+        &quot;short&quot;: &quot;MIPS medical care provider on board&quot;,
+        &quot;definition&quot;: &quot;Who gives medical care on board (openEHR &#x27;Medical care provider on board&#x27;).&quot;,
+        &quot;max&quot;: &quot;*&quot;
+      },
+      {
+        &quot;id&quot;: &quot;Extension.extension&quot;,
+        &quot;path&quot;: &quot;Extension.extension&quot;,
+        &quot;max&quot;: &quot;0&quot;
+      },
+      {
+        &quot;id&quot;: &quot;Extension.url&quot;,
+        &quot;path&quot;: &quot;Extension.url&quot;,
+        &quot;fixedUri&quot;: &quot;https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-medical-care-on-board&quot;
+      },
+      {
+        &quot;id&quot;: &quot;Extension.value[x]&quot;,
+        &quot;path&quot;: &quot;Extension.value[x]&quot;,
+        &quot;min&quot;: 1,
+        &quot;type&quot;: [
+          {
+            &quot;code&quot;: &quot;string&quot;
+          }
+        ]
+      }
+    ]
+  },
+  &quot;copyright&quot;: &quot;Copyright 2026 Enigma Global eHealth. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/&quot;
+}</pre><p style="margin-top:3rem;font-size:.85rem;color:#666">enigmaglobalhealth.fhir.mips 0.2.1 · draft, test use · © 2026 Enigma Global eHealth (MIPS) · CC-BY-4.0 · FHIR R4 (4.0.1)</p></body></html>

@@ -1,0 +1,57 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "mips-communication-method",
+  "url": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-communication-method",
+  "version": "0.2.1",
+  "name": "MIPSCommunicationMethod",
+  "title": "MIPS communication method",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "publisher": "Enigma Global eHealth (MIPS)",
+  "description": "How the vessel can communicate for medical advice, for example satellite telephone (openEHR 'Communication method').",
+  "fhirVersion": "4.0.1",
+  "kind": "complex-type",
+  "abstract": false,
+  "context": [
+    {
+      "type": "element",
+      "expression": "Location"
+    }
+  ],
+  "type": "Extension",
+  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Extension",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "Extension",
+        "path": "Extension",
+        "short": "MIPS communication method",
+        "definition": "How the vessel can communicate for medical advice, for example satellite telephone (openEHR 'Communication method').",
+        "max": "*"
+      },
+      {
+        "id": "Extension.extension",
+        "path": "Extension.extension",
+        "max": "0"
+      },
+      {
+        "id": "Extension.url",
+        "path": "Extension.url",
+        "fixedUri": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-communication-method"
+      },
+      {
+        "id": "Extension.value[x]",
+        "path": "Extension.value[x]",
+        "min": 1,
+        "type": [
+          {
+            "code": "string"
+          }
+        ]
+      }
+    ]
+  },
+  "copyright": "Copyright 2026 Enigma Global eHealth. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/"
+}

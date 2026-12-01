@@ -1,0 +1,25 @@
+{
+  "package-id": "enigmaglobalhealth.fhir.mips",
+  "title": "MIPS FHIR definitions",
+  "canonical": "https://fhir.enigmaglobalhealth.com",
+  "introduction": "FHIR definitions used by MIPS (Maritime International Patient Summary), Enigma Global eHealth.",
+  "list": [
+    {
+      "version": "current",
+      "desc": "Continuous build (the latest version)",
+      "path": "https://fhir.enigmaglobalhealth.com",
+      "status": "ci-build",
+      "current": true
+    },
+    {
+      "version": "0.2.1",
+      "date": "2026-12-01",
+      "desc": "MIPS (Maritime International Patient Summary) FHIR definitions: the ship status extension with its code system and value set, the ship detail extensions, and the identifier system for IMO ship numbers. Draft, test use.",
+      "path": "https://fhir.enigmaglobalhealth.com/0.2.1",
+      "status": "draft",
+      "sequence": "Draft",
+      "fhirversion": "4.0.1",
+      "current": true
+    }
+  ]
+}

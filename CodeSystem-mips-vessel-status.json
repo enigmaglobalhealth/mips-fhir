@@ -1,0 +1,33 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "mips-vessel-status",
+  "url": "https://fhir.enigmaglobalhealth.com/CodeSystem/mips-vessel-status",
+  "version": "0.2.1",
+  "name": "MIPSVesselStatus",
+  "title": "MIPS vessel status",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-29",
+  "publisher": "Enigma Global eHealth (MIPS)",
+  "description": "Where a vessel is in relation to port at the time recorded. Same meaning as the openEHR archetype CLUSTER.vessel_context.v0, element 'Vessel status' (at0005).",
+  "caseSensitive": true,
+  "content": "complete",
+  "concept": [
+    {
+      "code": "at-sea",
+      "display": "At sea",
+      "definition": "The vessel is at sea, underway or drifting. (openEHR at0006)"
+    },
+    {
+      "code": "at-anchor",
+      "display": "At anchor",
+      "definition": "The vessel is at anchor, outside a berth. (openEHR at0007)"
+    },
+    {
+      "code": "in-port",
+      "display": "In port",
+      "definition": "The vessel is moored alongside or at a berth in port. (openEHR at0008)"
+    }
+  ],
+  "copyright": "Copyright 2026 Enigma Global eHealth. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/"
+}

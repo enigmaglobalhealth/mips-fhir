@@ -1,0 +1,61 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "mips-vessel-status",
+  "url": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-vessel-status",
+  "version": "0.2.1",
+  "name": "MIPSVesselStatus",
+  "title": "MIPS vessel status",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-29",
+  "publisher": "Enigma Global eHealth (MIPS)",
+  "description": "Whether the vessel (recorded as a Location) is at sea, at anchor or in port at the time recorded.",
+  "fhirVersion": "4.0.1",
+  "kind": "complex-type",
+  "abstract": false,
+  "context": [
+    {
+      "type": "element",
+      "expression": "Location"
+    }
+  ],
+  "type": "Extension",
+  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Extension",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "Extension",
+        "path": "Extension",
+        "short": "Vessel status",
+        "definition": "Whether the vessel is at sea, at anchor or in port at the time recorded.",
+        "max": "1"
+      },
+      {
+        "id": "Extension.extension",
+        "path": "Extension.extension",
+        "max": "0"
+      },
+      {
+        "id": "Extension.url",
+        "path": "Extension.url",
+        "fixedUri": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-vessel-status"
+      },
+      {
+        "id": "Extension.value[x]",
+        "path": "Extension.value[x]",
+        "min": 1,
+        "type": [
+          {
+            "code": "Coding"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "valueSet": "https://fhir.enigmaglobalhealth.com/ValueSet/mips-vessel-status"
+        }
+      }
+    ]
+  },
+  "copyright": "Copyright 2026 Enigma Global eHealth. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/"
+}

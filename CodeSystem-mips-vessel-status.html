@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MIPS vessel status</title><style>body{font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;max-width:60rem;margin:2rem auto;padding:0 1rem;color:#1b1b1b;line-height:1.5}
+h1{font-size:1.6rem}h2{font-size:1.2rem;margin-top:2rem}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:.35rem .5rem;text-align:left;vertical-align:top}
+th{background:#f2f4f7}code,pre{background:#f6f8fa;border-radius:4px}code{padding:.1rem .3rem}pre{padding:.8rem;overflow:auto;font-size:.85rem}
+.note{background:#fff8e1;border:1px solid #f0d58c;padding:.6rem .8rem;border-radius:4px}a{color:#0b5cad}</style></head><body><p><a href="index.html">← MIPS FHIR definitions</a></p><h1>MIPS vessel status</h1><table><tr><th>Resource</th><td>CodeSystem</td></tr><tr><th>Canonical / URI</th><td>https://fhir.enigmaglobalhealth.com/CodeSystem/mips-vessel-status</td></tr><tr><th>Version</th><td>0.2.1</td></tr><tr><th>Status</th><td>draft</td></tr><tr><th>Summary</th><td>Codes: at-sea (At sea), at-anchor (At anchor), in-port (In port)</td></tr><tr><th>Description</th><td>Where a vessel is in relation to port at the time recorded. Same meaning as the openEHR archetype CLUSTER.vessel_context.v0, element &#x27;Vessel status&#x27; (at0005).</td></tr></table><p>Raw definition: <a href="CodeSystem-mips-vessel-status.json">CodeSystem-mips-vessel-status.json</a></p><h2>JSON</h2><pre>{
+  &quot;resourceType&quot;: &quot;CodeSystem&quot;,
+  &quot;id&quot;: &quot;mips-vessel-status&quot;,
+  &quot;url&quot;: &quot;https://fhir.enigmaglobalhealth.com/CodeSystem/mips-vessel-status&quot;,
+  &quot;version&quot;: &quot;0.2.1&quot;,
+  &quot;name&quot;: &quot;MIPSVesselStatus&quot;,
+  &quot;title&quot;: &quot;MIPS vessel status&quot;,
+  &quot;status&quot;: &quot;draft&quot;,
+  &quot;experimental&quot;: true,
+  &quot;date&quot;: &quot;2026-11-29&quot;,
+  &quot;publisher&quot;: &quot;Enigma Global eHealth (MIPS)&quot;,
+  &quot;description&quot;: &quot;Where a vessel is in relation to port at the time recorded. Same meaning as the openEHR archetype CLUSTER.vessel_context.v0, element &#x27;Vessel status&#x27; (at0005).&quot;,
+  &quot;caseSensitive&quot;: true,
+  &quot;content&quot;: &quot;complete&quot;,
+  &quot;concept&quot;: [
+    {
+      &quot;code&quot;: &quot;at-sea&quot;,
+      &quot;display&quot;: &quot;At sea&quot;,
+      &quot;definition&quot;: &quot;The vessel is at sea, underway or drifting. (openEHR at0006)&quot;
+    },
+    {
+      &quot;code&quot;: &quot;at-anchor&quot;,
+      &quot;display&quot;: &quot;At anchor&quot;,
+      &quot;definition&quot;: &quot;The vessel is at anchor, outside a berth. (openEHR at0007)&quot;
+    },
+    {
+      &quot;code&quot;: &quot;in-port&quot;,
+      &quot;display&quot;: &quot;In port&quot;,
+      &quot;definition&quot;: &quot;The vessel is moored alongside or at a berth in port. (openEHR at0008)&quot;
+    }
+  ],
+  &quot;copyright&quot;: &quot;Copyright 2026 Enigma Global eHealth. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/&quot;
+}</pre><p style="margin-top:3rem;font-size:.85rem;color:#666">enigmaglobalhealth.fhir.mips 0.2.1 · draft, test use · © 2026 Enigma Global eHealth (MIPS) · CC-BY-4.0 · FHIR R4 (4.0.1)</p></body></html>
