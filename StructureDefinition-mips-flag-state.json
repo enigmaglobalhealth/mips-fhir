@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mips-flag-state",
   "url": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-flag-state",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "name": "MIPSFlagState",
   "title": "MIPS flag state",
   "status": "draft",

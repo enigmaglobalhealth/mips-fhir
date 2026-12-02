@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mips-position-time",
   "url": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-position-time",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "name": "MIPSPositionTime",
   "title": "MIPS position date/time",
   "status": "draft",

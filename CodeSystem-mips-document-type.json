@@ -1,0 +1,23 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "mips-document-type",
+  "url": "https://fhir.enigmaglobalhealth.com/CodeSystem/mips-document-type",
+  "version": "0.2.2",
+  "name": "MIPSDocumentType",
+  "title": "MIPS document type",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-02",
+  "publisher": "Enigma Global eHealth (MIPS)",
+  "description": "Types of MIPS (Maritime International Patient Summary) documents that have no specific LOINC document code. Used as an additional coding in Composition.type, next to the LOINC document code (for the visit on board: LOINC 34109-9 \"Note\").",
+  "caseSensitive": true,
+  "content": "complete",
+  "concept": [
+    {
+      "code": "visit-on-board",
+      "display": "Maritime visit on board report",
+      "definition": "A report of a visit to a seafarer on board a ship, made by the ship's medical officer: the seafarer's problem, the findings, the treatment given, medicines from the ship's medicine chest and any work instruction. The medical officer is usually a ship's officer trained in medical care, not a physician, so the report is not a medical fitness certificate. Same meaning as the MIPS openEHR template \"MIPS visit on board\"."
+    }
+  ],
+  "copyright": "Copyright 2026 Enigma Global eHealth. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/"
+}

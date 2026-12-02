@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mips-medical-care-on-board",
   "url": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-medical-care-on-board",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "name": "MIPSMedicalCareOnBoard",
   "title": "MIPS medical care provider on board",
   "status": "draft",

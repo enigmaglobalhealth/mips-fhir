@@ -12,14 +12,23 @@
       "current": true
     },
     {
+      "version": "0.2.2",
+      "date": "2026-12-02",
+      "desc": "MIPS (Maritime International Patient Summary) FHIR definitions: the ship status extension with its code system and value set, the ship detail extensions, the identifier system for IMO ship numbers, and the MIPS document type code system (visit on board). Draft, test use.",
+      "path": "https://fhir.enigmaglobalhealth.com/0.2.2",
+      "status": "draft",
+      "sequence": "Draft",
+      "fhirversion": "4.0.1",
+      "current": true
+    },
+    {
       "version": "0.2.1",
       "date": "2026-12-01",
       "desc": "MIPS (Maritime International Patient Summary) FHIR definitions: the ship status extension with its code system and value set, the ship detail extensions, and the identifier system for IMO ship numbers. Draft, test use.",
       "path": "https://fhir.enigmaglobalhealth.com/0.2.1",
       "status": "draft",
       "sequence": "Draft",
-      "fhirversion": "4.0.1",
-      "current": true
+      "fhirversion": "4.0.1"
     }
   ]
 }

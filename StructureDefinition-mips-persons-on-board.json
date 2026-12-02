@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mips-persons-on-board",
   "url": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-persons-on-board",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "name": "MIPSPersonsOnBoard",
   "title": "MIPS number of persons on board",
   "status": "draft",

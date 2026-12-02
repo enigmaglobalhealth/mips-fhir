@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mips-medical-stores-category",
   "url": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-medical-stores-category",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "name": "MIPSMedicalStoresCategory",
   "title": "MIPS medical stores category",
   "status": "draft",

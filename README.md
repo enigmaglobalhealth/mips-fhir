@@ -7,12 +7,13 @@ MIPS (Maritime International Patient Summary) extends the HL7 International Pati
 (IPS 2.0.1) with the context a seafarer's record needs: the ship, its flag state, its position
 in time, the medical care available on board and the nearest medical care ashore.
 
-## What is in the package (version 0.2.1)
+## What is in the package (version 0.2.2)
 
 | Resources | What they add |
 | --- | --- |
 | 9 `StructureDefinition` extensions on `Location` | vessel type, flag state, vessel status, position time, persons on board, medical care on board, medical stores category, nearest medical care, communication method |
-| `CodeSystem` + `ValueSet` `mips-vessel-status` | at sea, in port, at anchor, in dry dock, under tow |
+| `CodeSystem` + `ValueSet` `mips-vessel-status` | at sea, at anchor, in port |
+| `CodeSystem` `mips-document-type` (since 0.2.2) | the MIPS document types without a LOINC code of their own: `visit-on-board` (maritime visit on board report), used next to LOINC 34109-9 "Note" |
 | `NamingSystem` `imo-ship-number` | the IMO ship identification number as an identifier system |
 
 Licence: **CC BY 4.0** — use, share and adapt the definitions, also commercially, with credit to
@@ -33,7 +34,7 @@ HTTPS is required — the HL7 validator refuses to fetch a package over plain ht
 
 ## Status
 
-Version 0.2.1, published 01-12-2026, for the HL7 FHIR Connectathon of January 2027
+Version 0.2.2, published 02-12-2026 (0.2.1 of 01-12-2026 stays available at `/0.2.1/package.tgz`), for the HL7 FHIR Connectathon of January 2027
 (International Patient Summary track). This is a draft for testing, not a normative standard.
 
 Enigma Global eHealth — https://www.enigmaglobalhealth.com

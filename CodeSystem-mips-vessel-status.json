@@ -2,7 +2,7 @@
   "resourceType": "CodeSystem",
   "id": "mips-vessel-status",
   "url": "https://fhir.enigmaglobalhealth.com/CodeSystem/mips-vessel-status",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "name": "MIPSVesselStatus",
   "title": "MIPS vessel status",
   "status": "draft",

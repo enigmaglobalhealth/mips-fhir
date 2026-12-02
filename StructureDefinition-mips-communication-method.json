@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mips-communication-method",
   "url": "https://fhir.enigmaglobalhealth.com/StructureDefinition/mips-communication-method",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "name": "MIPSCommunicationMethod",
   "title": "MIPS communication method",
   "status": "draft",
